@@ -9381,7 +9381,7 @@
     "insights.dashboard.table.noAccess": "您无权访问此工作流",
     "insights.dashboard.title": "洞察",
     "insights.dashboard.subtitle": "此实例上的工作流性能",
-    "insights.dashboard.subtitleWithAssistant": "此实例上的工作流性能和 n8n 助手使用情况",
+    "insights.dashboard.subtitleWithAssistant": "此实例上的工作流性能和助手使用情况",
     "insights.tabs.workflows": "工作流",
     "insights.tabs.assistant": "助手",
     "insights.dashboard.search.placeholder": "所有项目",
