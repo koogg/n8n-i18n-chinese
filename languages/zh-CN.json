@@ -13850,6 +13850,7 @@
     "agents.builder.addTrigger.telegram.public.warning": "任何 Telegram 用户都可以与此智能体聊天。",
     "agents.builder.addTrigger.telegram.users.label": "限制访问用户",
     "agents.builder.addTrigger.telegram.users.placeholder": "输入用户 ID 或用户名，然后按空格键",
+    "agents.builder.addTrigger.telegram.users.remove": "移除 {entry}",
     "agents.builder.addTrigger.telegram.validation.invalid": "请输入有效的 Telegram 用户 ID 或用户名。",
     "agents.builder.addTrigger.telegram.validation.required": "请至少添加一个 Telegram 用户 ID 或用户名。",
     "agents.builder.addTrigger.session.idleTimeout.label": "不活跃后开启新会话",
